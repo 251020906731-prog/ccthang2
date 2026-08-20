@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hồ Sơ Phác Thảo Giao Diện - Vietnam Travel</title>
+    <style>
+        /* Phong cách Wireframe chuẩn: Đơn sắc (Monochrome), Không màu sắc trang trí */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #111;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border: 2px solid #222;
+        }
+
+        h1, h2, h3 {
+            color: #000;
+            margin-bottom: 15px;
+        }
+
+        p, ul {
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .essay-section {
+            border-bottom: 2px dashed #888;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        /* Khung hiển thị Wireframe */
+        .wireframe-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .wireframe-card {
+            border: 2px solid #000;
+            padding: 20px;
+            background-color: #fafafa;
+        }
+
+        .wireframe-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            background-color: #e0e0e0;
+            padding: 8px;
+            border: 1px solid #999;
+        }
+
+        /* Mô phỏng các hình khối Wireframe */
+        .mockup-container {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 25px;
+            margin-top: 15px;
+            background-color: #fff;
+            padding: 15px;
+            border: 1px dashed #666;
+            overflow-x: auto;
+        }
+
+        /* Mockup Mobile Wireframe */
+        .mock-mobile {
+            width: 250px;
+            min-height: 420px;
+            border: 3px solid #000;
+            border-radius: 10px;
+            padding: 10px;
+            background-color: #fff;
+        }
+
+        /* Mockup Desktop Wireframe */
+        .mock-desktop {
+            width: 100%;
+            max-width: 580px;
+            min-height: 380px;
+            border: 3px solid #000;
+            padding: 10px;
+            background-color: #fff;
+        }
+
+        /* Thành phần Placeholder của Wireframe */
+        .wf-box {
+            background-color: #e6e6e6;
+            border: 1px solid #777;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #444;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .wf-header { height: 35px; }
+        .wf-hero { height: 130px; }
+        .wf-content { height: 75px; }
+        .wf-sidebar { height: 160px; }
+
+        .wf-row {
+            display: flex;
+            gap: 8px;
+        }
+
+        .wf-col-33 { width: 33.33%; }
+        .wf-col-66 { width: 66.66%; }
+        .wf-col-50 { width: 50%; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Báo Cáo Phác Thảo Giao Diện (Wireframe): Vietnam Travel</h1>
+
+        <!-- Bài viết ngắn gọn giải trình thiết kế -->
+        <div class="essay-section">
+            <h2>1. Thuyết Minh Ý Tưởng & Bố Cục</h2>
+            <p>Dự án <strong>Vietnam Travel</strong> được xây dựng với mục tiêu cung cấp thông tin du lịch tương tác. Nhằm tối ưu hóa trải nghiệm người dùng, cấu trúc giao diện tuân thủ chặt chẽ nguyên tắc Wireframe: chỉ tập trung vào phân bổ vị trí nội dung và luồng truy cập, tuyệt đối không sử dụng màu sắc trí tuệ hay hình ảnh thực tế.</p>
+            <p>Hệ thống hỗ trợ 2 chế độ xem phản ứng (Responsive) rõ rệt:</p>
+            <ul>
+                <li><strong>Chế độ Di Động (Mobile View):</strong> Thiết kế dạng 1 cột duy nhất. Thanh điều hướng rút gọn thành biểu tượng Menu Hamburger. Nội dung và hình ảnh xếp chồng theo chiều dọc để dễ thao tác cuộn trên màn hình cảm ứng.</li>
+                <li><strong>Chế độ Màn Hình Lớn (Desktop View):</strong> Khai thác tối đa chiều rộng màn hình bằng cách dàn hàng ngang thanh Menu, chia nhỏ nội dung thành dạng Lưới (Grid) 2-3 cột kết hợp Thanh bên (Sidebar).</li>
+                <li><strong>Trang Đích Độc Đáo (Landing Page):</strong> Bố cục khác biệt với các trang con nhờ khối <em>Hero Banner</em> cỡ lớn ấn tượng ở đầu trang, đi kèm khu vực Call-to-Action (CTA) nổi bật và danh sách địa điểm gợi ý theo tỉ lệ bất đối xứng (66% - 33%).</li>
+            </ul>
+        </div>
+
+        <!-- Phần hiển thị các bản phác thảo -->
+        <h2>2. Bản Phác Thảo Chi Tiết (Wireframes)</h2>
+
+        <div class="wireframe-grid">
+            <!-- Bản phác thảo 1: Trang Đích (Landing Page) -->
+            <div class="wireframe-card">
+                <div class="wireframe-title">Phác Thảo 01: Trang Đích (Landing Page - Bố cục độc đáo)</div>
+                <p>Tập trung vào khối Hero Banner lớn ở đầu trang để gây ấn tượng mạnh ban đầu.</p>
+
+                <div class="mockup-container">
+                    <!-- Mobile View -->
+                    <div>
+                        <p style="text-align:center; font-size:0.85rem; font-weight:bold;">[Di Động]</p>
+                        <div class="mock-mobile">
+                            <div class="wf-box wf-header">Logo & Menu Icon</div>
+                            <div class="wf-box wf-hero">Hero Image Banner</div>
+                            <div class="wf-box wf-content">Tiêu đề & Đặt Tour (CTA)</div>
+                            <div class="wf-box wf-content">Địa điểm nổi bật (List)</div>
+                        </div>
+                    </div>
+
+                    <!-- Desktop View -->
+                    <div style="flex-grow:1;">
+                        <p style="text-align:center; font-size:0.85rem; font-weight:bold;">[Máy Tính / Màn Hình Lớn]</p>
+                        <div class="mock-desktop">
+                            <div class="wf-row">
+                                <div class="wf-box wf-col-33 wf-header">Logo</div>
+                                <div class="wf-box wf-col-66 wf-header">Thanh Điều Hướng Ngang</div>
+                            </div>
+                            <div class="wf-box wf-hero">Hero Image Banner (Cỡ lớn)</div>
+                            <div class="wf-row">
+                                <div class="wf-box wf-col-66 wf-sidebar">Nội Dung Giới Thiệu & Nút CTA</div>
+                                <div class="wf-box wf-col-33 wf-sidebar">Tin Tức / Tour Nổi Bật</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bản phác thảo 2: Trang Danh Sách Tour (Listing Page) -->
+            <div class="wireframe-card">
+                <div class="wireframe-title">Phác Thảo 02: Trang Danh Sách Tour (Listing Page)</div>
+                <p>Chuyển đổi linh hoạt từ danh sách xếp chồng (Mobile) sang dạng lưới 2 cột kèm Sidebar bộ lọc (Desktop).</p>
+
+                <div class="mockup-container">
+                    <!-- Mobile View -->
+                    <div>
+                        <p style="text-align:center; font-size:0.85rem; font-weight:bold;">[Di Động]</p>
+                        <div class="mock-mobile">
+                            <div class="wf-box wf-header">Header / Search Bar</div>
+                            <div class="wf-box wf-content">Thẻ Tour 1</div>
+                            <div class="wf-box wf-content">Thẻ Tour 2</div>
+                            <div class="wf-box wf-content">Thẻ Tour 3</div>
+                        </div>
+                    </div>
+
+                    <!-- Desktop View -->
+                    <div style="flex-grow:1;">
+                        <p style="text-align:center; font-size:0.85rem; font-weight:bold;">[Máy Tính / Màn Hình Lớn]</p>
+                        <div class="mock-desktop">
+                            <div class="wf-box wf-header">Header & Ô Tìm Kiếm</div>
+                            <div class="wf-row">
+                                <div class="wf-box wf-col-33 wf-sidebar">Bộ Lọc Tìm Kiếm (Sidebar)</div>
+                                <div class="wf-box wf-col-66 wf-sidebar">
+                                    <div class="wf-row" style="width:100%;">
+                                        <div class="wf-box wf-col-50 wf-content">Tour A</div>
+                                        <div class="wf-box wf-col-50 wf-content">Tour B</div>
+                                    </div>
+                                    <div class="wf-row" style="width:100%;">
+                                        <div class="wf-box wf-col-50 wf-content">Tour C</div>
+                                        <div class="wf-box wf-col-50 wf-content">Tour D</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
